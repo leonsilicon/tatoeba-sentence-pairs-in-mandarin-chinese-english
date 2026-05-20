@@ -1,6 +1,6 @@
 {
   "name": "tatoeba-sentence-pairs-in-mandarin-chinese-english",
-  "version": "0.0.0",
+  "version": "0.20260520.0",
   "description": "Tatoeba sentence pairs in Mandarin Chinese and English, exported as JSON.",
   "homepage": "https://github.com/leonsilicon/tatoeba-sentence-pairs-in-mandarin-chinese-english#readme",
   "bugs": {
